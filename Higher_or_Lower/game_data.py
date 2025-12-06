@@ -1,0 +1,22 @@
+data = [
+    {"name": "Cristiano Ronaldo", "value": 662, "country": "Portugal", "profession": "Footballer", "description": "Instagram followers in millions"},
+    {"name": "Lionel Messi", "value": 506, "country": "Argentina", "profession": "Footballer", "description": "Instagram followers in millions"},
+    {"name": "Selena Gomez", "value": 417, "country": "United States", "profession": "Singer, Actress", "description": "Instagram followers in millions"},
+    {"name": "Kylie Jenner", "value": 393, "country": "United States", "profession": "Entrepreneur, Media Personality", "description": "Instagram followers in millions"},
+    {"name": "Dwayne Johnson", "value": 392, "country": "United States", "profession": "Actor, Producer", "description": "Instagram followers in millions"},
+    {"name": "Ariana Grande", "value": 374, "country": "United States", "profession": "Singer, Actress", "description": "Instagram followers in millions"},
+    {"name": "Kim Kardashian", "value": 355, "country": "United States", "profession": "Media Personality, Businesswoman", "description": "Instagram followers in millions"},
+    {"name": "Beyoncé", "value": 310, "country": "United States", "profession": "Singer, Actress", "description": "Instagram followers in millions"},
+    {"name": "Khloé Kardashian", "value": 305, "country": "United States", "profession": "Media Personality, Businesswoman", "description": "Instagram followers in millions"},
+    {"name": "Justin Bieber", "value": 294, "country": "Canada", "profession": "Singer", "description": "Instagram followers in millions"},
+    {"name": "Kendall Jenner", "value": 292, "country": "United States", "profession": "Model, Media Personality", "description": "Instagram followers in millions"},
+    {"name": "National Geographic", "value": 283, "country": "United States", "profession": "Media (Magazine)", "description": "Instagram followers in millions"},
+    {"name": "Taylor Swift", "value": 280, "country": "United States", "profession": "Singer, Songwriter", "description": "Instagram followers in millions"},
+    {"name": "Virat Kohli", "value": 270, "country": "India", "profession": "Cricketer", "description": "Instagram followers in millions"},
+    {"name": "Jennifer Lopez", "value": 250, "country": "United States", "profession": "Singer, Actress", "description": "Instagram followers in millions"},
+    {"name": "Nicki Minaj", "value": 228, "country": "United States", "profession": "Rapper, Singer", "description": "Instagram followers in millions"},
+    {"name": "Kourtney Kardashian", "value": 220, "country": "United States", "profession": "Media Personality, Businesswoman", "description": "Instagram followers in millions"},
+    {"name": "Neymar", "value": 219, "country": "Brazil", "profession": "Footballer", "description": "Instagram followers in millions"},
+    {"name": "Miley Cyrus", "value": 200, "country": "United States", "profession": "Singer, Actress", "description": "Instagram followers in millions"},
+    {"name": "Katy Perry", "value": 195, "country": "United States", "profession": "Singer", "description": "Instagram followers in millions"}
+]
